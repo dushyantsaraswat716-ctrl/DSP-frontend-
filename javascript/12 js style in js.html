@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Lorem ipsum dolor sit amet.</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsa, aliquid?</p>
+    <button onclick="getStyle()">click</button>
+
+
+    <script>
+        // Styling By Javascript
+
+        let head = document.querySelector('h1')
+        console.log(head);
+
+        function getStyle() {
+            head.style.color = 'crimson'
+            head.style.backgroundColor = 'black'
+            head.style.borderTopLeftRadius = '10px'
+        }
+
+
+    </script>
+</body>
+
+</html>

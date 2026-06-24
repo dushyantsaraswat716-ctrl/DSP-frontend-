@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .box {
+            height: 200px;
+            width: 200px;
+            background-color: crimson;
+            animation-name: move1;
+            animation-duration: 4s;
+            /* animation-delay: 2s; */
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            /* animation-fill-mode: forwards; */
+        }
+
+
+        @keyframes move {
+            from {
+                transform: translate(0, 0) rotate(0deg);
+                background-color: crimson;
+            }
+
+            to {
+                transform: translate(500px, 0) rotate(90deg);
+                background-color: lightseagreen;
+            }
+        }
+
+        @keyframes move1 {
+            0% {
+                transform: translate(0, 0);
+                background-color: crimson;
+            }
+
+            25% {
+                transform: translate(400px, 0) scale(.5);
+                background-color: lightseagreen;
+            }
+
+            50% {
+                transform: translate(400px, 400px) scale(1);
+                background-color: orange;
+            }
+
+            75% {
+                transform: translate(0, 400px) scale(.5);
+                background-color: aqua;
+            }
+
+            100% {
+                transform: translate(0, 0) scale(1);
+                background-color: greenyellow;
+            }
+        }
+
+        button {
+            position: fixed;
+            right: 200px;
+            top: 300px;
+            padding: 15px 30px;
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+            font-size: 18px;
+            border-radius: 8px;
+            animation: move2 4s linear infinite;
+        }
+
+        @keyframes move2 {
+            0% {
+                transform: translateX(0);
+            }
+
+            25% {
+                transform: translateX(100px);
+            }
+
+            50% {
+                transform: translateX(0);
+            }
+
+            75% {
+                transform: translateX(-100px);
+            }
+
+            100% {
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <button>click me</button>
+</body>
+
+</html>

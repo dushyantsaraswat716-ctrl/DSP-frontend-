@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        h1::first-letter {
+            font-size: 80px;
+            color: crimson;
+            font-family: cursive;
+        }
+
+        p::first-line {
+            color: orange;
+        }
+
+        input {
+            color: aqua;
+        }
+
+        input::placeholder {
+            color: orange;
+        }
+
+        h1::before {
+            content: 'First ';
+            color: crimson;
+            font-family: cursive;
+        }
+
+        h1::after {
+            content: " Last";
+            color: crimson;
+            font-family: cursive;
+        }
+
+        h2 {
+            color: orange;
+            font-size: 40px;
+            margin-left: 200px;
+            position: relative;
+            /* border: 2px solid black; */
+            width: fit-content;
+        }
+
+        h2::before {
+            content: '';
+            position: absolute;
+            left: -15px;
+            height: 50px;
+            width: 50px;
+            border-left: 5px solid aqua;
+            border-bottom: 5px solid aqua;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            right: -15px;
+            top: -5px;
+            height: 50px;
+            width: 50px;
+            border-right: 5px solid aqua;
+            border-top: 5px solid aqua;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Hello World</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+
+    <h2>Lorem ipsum dolor sit.</h2>
+
+    <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor, earum!</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla nemo doloribus necessitatibus illum fugiat fuga
+        soluta et omnis blanditiis, commodi placeat quas quis consectetur autem beatae deserunt inventore corrupti
+        assumenda officiis, enim consequuntur quae consequatur ratione totam. Minus, vel consectetur.</p>
+
+    <input type="text" placeholder="Enter Your Name">
+</body>
+
+</html>

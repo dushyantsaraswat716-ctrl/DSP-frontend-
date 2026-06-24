@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .red {
+            color: crimson;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="head sub-head">Lorem ipsum dolor sit amet.</h1>
+    <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <button onclick="addClass()">add</button>
+    <button onclick="removeClass()">remove</button>
+    <button onclick="toggleClass()">toggle</button>
+    <button onclick="isAvailable()">is available</button>
+
+    <script>
+        // handling classes
+        let heading = document.querySelector('.head')
+
+        // className
+        // let classes = heading.className
+        // console.log(classes);
+
+        // classList
+        // let list = heading.classList
+        // console.log(list);
+
+        // add
+        function addClass() {
+            heading.classList.add('red')
+        }
+
+        // remove
+        function removeClass() {
+            heading.classList.remove('red')
+        }
+
+        // toggle
+        function toggleClass() {
+            heading.classList.toggle('red')
+        }
+
+        //contains
+        function isAvailable() {
+            let avail = heading.classList.contains('red')
+            console.log(avail);
+        }
+
+
+
+
+    </script>
+</body>
+
+</html>

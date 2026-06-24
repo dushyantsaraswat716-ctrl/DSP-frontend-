@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            height: 70px;
+            align-items: center;
+            padding-inline: 50px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: rgb(239, 51, 51);
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 30px;
+        }
+
+        .menu,
+        .nav-icon {
+            display: flex;
+            list-style: none;
+        }
+
+        .menu {
+            gap: 40px;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+        }
+
+        .nav-icon {
+            gap: 15px;
+        }
+
+        .nav-icon li:first-child {
+            border-left: 2px solid black;
+            border-right: 2px solid black;
+            padding-inline: 25px;
+        }
+
+        .main-section {
+            height: calc(100vh - 70px);
+            display: flex;
+        }
+
+        .left-content {
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 100px;
+            background-color: rgb(239, 51, 51);
+            color: white;
+        }
+
+        .left-content h1 {
+            font-size: 80px;
+            font-family: cursive;
+            margin-bottom: 20px;
+        }
+
+        .right-image {
+            width: 50%;
+            background-image: url(https://www.ulc.org/assets/ulc/blog/woman-at-work.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">POFO<span>*</span></div>
+            <div class="nav-right">
+                <ul class="menu">
+                    <li><a href="#">HOME</a></li>
+                    <li><a href="#">PAGES</a></li>
+                    <li><a href="#">PORTFOLIO</a></li>
+                    <li><a href="#">BLOG</a></li>
+                    <li><a href="#">ELEMENTS</a></li>
+                    <li><a href="#">FEATURES</a></li>
+                </ul>
+                <ul class="nav-icon">
+                    <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-user"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="main-section">
+            <div class="left-content">
+                <h1>pixel <br> perfect <br> design</h1>
+                <p>we are creative design agency ----------------</p>
+            </div>
+            <div class="right-image"></div>
+        </section>
+    </main>
+
+
+</body>
+
+</html>

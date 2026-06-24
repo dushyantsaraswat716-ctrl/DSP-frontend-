@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .box {
+            height: 500px;
+            background-color: lightseagreen;
+            padding: 20px;
+        }
+
+        .box p {
+            background-color: greenyellow;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .todo-box {
+            background-color: black;
+            padding: 20px;
+            width: fit-content;
+            margin-inline: auto;
+        }
+
+        .todos {
+            background-color: lightblue;
+            padding: 10px;
+            height: 400px;
+        }
+
+        .todos p {
+            background-color: crimson;
+            padding: 5px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <div class="box">
+        <p>Lorem ipsum dolor sit amet.</p>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+    <button onclick="createPara()">add para</button>
+
+    <div class="todo-box">
+        <div class="input-box">
+            <input type="text" id="todo">
+            <button onclick="addTodo()">add</button>
+        </div>
+
+        <div class="todos">
+            <p>Go to Gym</p>
+        </div>
+    </div>
+
+
+    <script>
+        // element creating methods
+
+        // // createElement
+        // let element = document.createElement('p')
+        // console.log(element);
+
+        // // createTextNode
+        // let content = document.createTextNode('This is a paragraph')
+        // console.log(content);
+
+        // // appendChild()
+        // element.appendChild(content)
+        // console.log(element);
+
+        // // insertAdjacentElement (beforebegin, afterbegin, beforeend, afterend)
+        // let box = document.querySelector('.box')
+        // box.insertAdjacentElement('beforeend',element)
+
+
+
+        // example
+
+        function createPara() {
+            // createElement
+            let element = document.createElement('p')
+            console.log(element);
+
+            // createTextNode
+            let content = document.createTextNode('This is a paragraph')
+            console.log(content);
+
+            // appendChild()
+            element.appendChild(content)
+            console.log(element);
+
+            // insertAdjacentElement (beforebegin, afterbegin, beforeend, afterend)
+            let box = document.querySelector('.box')
+            box.insertAdjacentElement('beforeend', element)
+        }
+
+
+        function addTodo() {
+            let input = document.querySelector('#todo')
+            let value = input.value
+            console.log(value);
+
+
+            // createElement
+            let element = document.createElement('p')
+            console.log(element);
+
+            // createTextNode
+            let content = document.createTextNode(value)
+            console.log(content);
+
+            // appendChild()
+            element.appendChild(content)
+            console.log(element);
+
+            // insertAdjacentElement (beforebegin, afterbegin, beforeend, afterend)
+            let todos = document.querySelector('.todos')
+            todos.insertAdjacentElement('beforeend', element)
+
+            input.value = ''
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

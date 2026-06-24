@@ -1,0 +1,166 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .color-box {
+            height: 200px;
+            width: 200px;
+            background-color: greenyellow;
+            border: 2px solid black;
+        }
+
+        .circle {
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="head">Hello World</h1>
+    <h2>I am h2</h2>
+    <div class="box">
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+    <p id="para" class="head" style="color: crimson;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Iste,
+        quae?</p>
+
+    <div class="color-box"></div>
+
+    <button onclick="changeText()">click</button>
+    <button onclick="changeHTML()">click me</button>
+    <button onclick="changeTextColor()">change para color</button>
+    <button onclick="getCircle()">circle</button>
+    <button onclick="getBox()">box</button>
+    <button onclick="removeAttr()">remove attr</button>
+
+
+    <script>
+
+        // DOM
+
+//         Targeting Elements
+
+//         getElementById()
+
+//         let para = document.getElementById('para')
+//         console.log(para);
+
+
+//         getElementsByClassName()
+
+//         let heading = document.getElementsByClassName('head')
+//         console.log(heading[1]);
+
+
+//         getElementsByTagName()
+
+//         let btn = document.getElementsByTagName('button')
+//         console.log(btn[1]);
+
+//         innerText()
+
+//         let head = document.getElementsByClassName('head')[0]
+//         console.log(head);
+
+//         getting
+//         let value = head.innerText
+//         console.log(value);
+
+//         changing
+//         function changeText() {
+//             head.innerText = 'This is my Paragraph'
+//         }
+
+//         innerHTML
+
+//         let box = document.getElementsByClassName('box')[0]
+
+//         getting
+//         let value = box.innerHTML
+//         console.log(value);
+
+
+//         changing
+//         function changeHTML() {
+//             box.innerHTML = '<a href="#">Go Somewhere</a>'
+//         }
+
+
+
+//         Attributes
+//         let para = document.getElementById('para')
+//         console.log(para);
+
+//         let attr = para.attributes
+//         console.log(attr);
+
+//         getAttribute
+//         let value = para.getAttribute('style')
+//         console.log(value);
+
+//         setAttribute
+//         function changeTextColor() {
+//             para.setAttribute('style', 'color:aqua;')
+//         }
+
+//         let colorBox = document.getElementsByClassName('color-box')[0]
+
+//         function getCircle() {
+//             colorBox.setAttribute('class', 'color-box circle')
+//         }
+//         function getBox() {
+//             colorBox.setAttribute('class', 'color-box')
+//         }
+
+//         removeAttribute
+
+//         function removeAttr() {
+//             para.removeAttribute('style')
+//         }
+
+
+
+// example
+
+//         let box = document.getElementsByClassName('small-box')[0]
+//         console.log(box);
+
+//         function getCircle(){
+//             box.setAttribute('class','small-box circle')
+//         }
+
+//         function getBox(){
+//             box.setAttribute('class','small-box')
+//         }
+        
+        
+
+
+
+        
+        // Advanced Targeting Methods
+
+        // querySelector
+
+        // let heading = document.querySelector('.head')
+        // console.log(heading);
+
+        // let para = document.querySelector('#para')
+        // console.log(para);
+
+        // let btn = document.querySelectorAll('button')
+        // console.log(btn);
+
+        // let h2 = document.querySelector('.box > h2')
+        // console.log(h2);
+        
+
+    </script>
+</body>
+
+</html>

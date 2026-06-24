@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .sidebar {
+            height: 100vh;
+            width: 250px;
+            background-color: rgb(34, 33, 33);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: fixed;
+            left: 0px;
+            top: 0;
+            transition: .6s;
+        }
+
+        .sidebar-in {
+            left: -250px;
+        }
+
+
+        .logo {
+            font-size: 30px;
+            font-family: cursive;
+        }
+
+        button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">Company</div>
+    </div>
+
+    <button onclick="toggleSidebar()">Toggle</button>
+
+    <script>
+        let sidebar = document.querySelector('.sidebar')
+
+        function toggleSidebar() {
+            sidebar.classList.toggle('sidebar-in')
+        }
+
+    </script>
+</body>
+
+</html>

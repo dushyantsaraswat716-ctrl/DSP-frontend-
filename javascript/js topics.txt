@@ -1,0 +1,471 @@
+----Introduction To JavaScript----
+
+1.what is JavaScript.
+2.How to attach JavaScript in a html file.
+    a.Internal
+    b.External
+3.What is script tag in html.
+4.comments in JavaScript :-
+    a.Single Line Comment
+    b.Multiple Line Comment
+
+
+----Data Handling In JavaScript----
+
+1.What are variables.
+2.Why we use variable.
+    The general rules for constructing names for variables (unique identifiers) are:
+        a.Names can contain letters, digits, underscores, and dollar signs.
+        b.Names must begin with a letter.
+        c.Names can also begin with $ and _.
+        d.Names are case sensitive (y and Y are different variables).
+        e.Reserved words (like JavaScript keywords) cannot be used as names.
+
+3.Types of variables in JavaScript.
+4.Difference between let,var and const (declaration,assignment and scops).
+5.What is datatype (a type of data which we can store in variables).
+6.Types of datatype :-
+
+    a. primitive (pass by value)  
+        number,
+        string,
+        boolean,
+        undefined,
+        null,
+        bigInt,
+        Symbol  
+                                                 
+    b. non-primitive (pass by reference)
+        array,
+        object,
+        function
+
+(number value for bigInt = 2^53-1)
+
+
+----Operators In JavaScript----
+
+1.what are Operators and operands, Difference between binary and unary Operator.
+
+2.Types of Operators :-
+
+    a. Arithmetic Operators
+        (+, -, *, **, /, %, ++, --)
+
+    b. assignment Operators
+        (=, +=, -=, *=, /=, %=, **=)
+
+    c. Comparison Operators
+        (==, ===, !=, !==, >, <, >=, <=)
+
+    d. Logical Operators
+        (&&, ||, !)
+
+
+----Conditionals(if, else, else if, switch case)----
+
+1.Use of if statement
+2.Use of if and else statement
+3.if and else if ladders
+4.what is switch case
+
+
+----Questions on Conditionals----
+
+1.Write a program that determines whether a given number is positive or negative.
+2.Write a program that checks if a number is even or odd.
+3.Write a program to determine the greater of two numbers.
+4.Perform arithmetic operations on two numbers
+5.Find check if a year is leap year or not
+
+
+----Tooltips----
+
+1.Ternery Operator
+2.Concatination
+3.String to Number conversion
+4.template literals
+5.Alert Box
+6.Confirm Box
+7.Prompt Box
+
+
+----Functions----
+
+1.What is a Function
+2.Why we use Functions
+3.Types of function declaration
+4.How we call a function
+5.Functions with parameters and arguements
+6.Function with return statement
+
+
+----Basic Events----
+
+1.What is Events.
+2.Types of Events
+
+Mouse Events:-
+    1.click (onclick)
+    2.Double Click (ondblclick)
+    3.Right Click (oncontextmenu)
+    4.Mouse Enter (onmouseenter)
+    5.Mouse Out (onmouseout)
+    6.Mouse Down (onmousedown)
+    7.Mouse Up  (onmouseup)
+
+KeyBoard Events:-
+    1.Key Press (onkeypress)
+    2.Key Down  (onkeydown)
+    3.Key Up    (onkeyup)
+
+Window Events:-
+    1.Load  (onload)
+    2.Unload (onunload)
+    3.Resize (onresize)
+    4.Scroll (onscoll)
+
+
+
+----Loops----
+
+1.What is a Loop.
+2.Why we use Loops.
+3.Types of Loops :-
+    a. For Loop
+    b. While Loop
+    c. Do While Loop
+4.Break and Continue statement.
+5.Nested Loops.
+6.Loop Patterns :-
+
+    a. 1
+       1 2
+       1 2 3
+       1 2 3 4
+       1 2 3 4 5
+
+    b. 1
+       2 2
+       3 3 3
+       4 4 4 4
+       5 5 5 5 5
+
+    c. 5 5 5 5 5 
+       4 4 4 4 
+       3 3 3 
+       2 2 
+       1 
+
+    d. 5 4 3 2 1
+       4 3 2 1 
+       3 2 1
+       2 1
+       1
+
+    e. 11
+         22
+           33
+             44
+               55
+
+    f. *
+         *
+           *
+             *
+               *
+    
+
+
+---DOM (document object model)---
+
+1.What is DOM?
+2.Why we use DOM?
+3.Getting elements from html to JavaScript.
+    a.document.getElementById()
+    b.document.getElementsByClassName()
+    c.document.getElementByTagName()
+4.getting and changing the content and Html of a element of html:-
+    a.innerText
+    b.innerHTML
+
+5. getting and changing the attributes value of a html element:-
+    a.Attributes
+    b.getAttribute
+    c.setAttribute
+    d.removeAttribute
+
+6. Advanced method of targeting elements.
+    a.querySelector
+    b.querySelectorAll
+
+7.Handling Classes in JavaScript.
+    a.className
+    b.classList:-
+        i.  Add
+        ii. Remove 
+        iii.Toggle
+        iv. contain
+        
+8. Adding style By JavaScript.
+    a. style method
+
+9. DOM Traversal Methods.
+    a.parentElement
+    b.children
+    c.firstElementChild
+    d.lastElementChild
+    e.nextElementSibling
+    f.previousElementSibling
+
+10. DOM Element Creating Methods
+    a.createElement             <p></p>
+    b.createTextNode            "hello world"
+    c.appendChild               <p> hello world </p>
+    d.insertAdjacentElement     (adding this element to html)
+
+11.Events handling with DOM
+    a.addEventListener
+    b.removeEventListener
+    c.this context in events
+    d.event parameter in events
+    d.form events :-
+        i.   focus
+        ii.  blur
+        iii. input
+        iv.  change
+        v.   select
+        vi.  submit
+
+
+----Arrays----
+1.What is an array.
+2.Why we use array.
+3.How to make an array :-
+    a.Expression
+    b.Contructor
+4.Getting and Setting the values of an array
+5.Nested Arrays
+    a.2D
+    b.3D
+6.Array Methods
+    a.sort()
+    b.reverse()
+    c.pop()
+    d.push()
+    e.shift()
+    f.unshift()
+    g.concat()
+    h.indexOf()
+    i.lastIndexOf()
+    j.includes()
+    k.slice()
+    l.splice()
+    m.fill()
+
+7.Loops of Arrays :-
+    a.forEach()
+    b.map()
+    c.filter()
+    d.find()
+    e.reduce() (adding all the values)
+
+
+----Objects----
+1.What is Object.
+2.How to create object.
+    a.Expression Method.
+    b.Constructor Method.
+3.Getting and Changing the values of an object.
+4.Nested Object.
+5.Creation Of Methods.
+6.this context in methods
+7.for in loop
+8.array of Objects
+
+
+----String----
+1.What is String. (this is a javascript datatype and which we used to store alphabetic,numberic,alphanumeric,symbols)
+2.How to write a string.
+3.string methods:-
+    a.length (property)
+    b.toLowerCase()
+    c.toUpperCase()
+    d.includes()
+    e.startsWith()
+    f.endsWith()
+    g.indexOf()
+    h.lastIndexOf()
+    i.replace()
+    j.trim()
+    k.charAt()
+    l.charCodeAt()
+    m.concat()
+    n.split()
+    o.repeat()
+    p.slice()
+    q.subString()
+    r.subStr()
+    s.toString()
+
+
+----setIntervel and setTimeOut----
+1.setIntervel()
+3.setTimeout()
+2.clearIntervel()
+4.clearTimeout()
+
+
+----Date Object----
+1.getFullYear()
+2.getMonth()
+3.getDate()
+4.getDay()
+5.getHours()
+6.getMinutes()
+7.getSeconds()
+8.getMilliseconds()
+9.getTime()
+
+----Math Object----
+1.pow()
+2.round()
+3.ceil()
+4.floor()
+5.PI
+6.sqrt()
+7.abs()
+
+----promises----
+1.What is promises?
+2.how to make promises?
+3.what is then() and catch() methods
+
+----fetch method----
+1.what is fetch mathod? (Type of data is json)
+2.How to use fetch method :-
+    a.promises
+    b.async and await
+
+----async and await----
+1.what is async and await?
+2.how to write async and await?
+3.uses of async and await :-
+    a.promises
+    b.fetch method
+
+----Error handling with try and catch----
+1.what is try and catch and where we use them?
+2.how to write try and catch block
+
+----BOM (Browser Object Model)----
+1.what is BOM?
+2.InnerWidth ,InnerHeight and outerWidth,OuterHeight
+3.how to open and close a new window :-
+    a.open()
+    b.close()
+4.positions of pointer :-
+    a.clientX and clientY
+    b.pageX and pageY
+    c.offsetX and offsetY
+    
+5.key properties :-
+    a.controlKey
+    b.shiftKey
+    c.altKey
+
+
+----Libraries----
+1.Owl Carousel
+2.Swiper js
+3.TypedJs
+
+
+----JQuery----
+1.What is Jquery?
+2.how to link Jquery?
+
+3.Syntax of Jquery:-
+    $(selector).action()
+
+4.Jquery events:-
+    a.syntax:-
+        $(selector).event(callBackFuntion)
+
+5.Jquery Effects :-
+
+    syntax:-
+        $(selector).effect(speed,callBackFuntion)
+
+    types:-
+    a.hide()
+    b.show()
+    c.toggle()
+    d.fadeOut()
+    e.fadeIn()
+    f.fadeToggle()
+    g.fadeTo()
+    h.slideUp()
+    i.slideDown
+    j.slideToggle()
+
+6.Jquery custom animations
+    syntax:-
+        $(selector).animate({property:value},speed,callBackFuntion)
+
+7.Jquery Html
+    a.html()
+    b.text()
+    c.val()
+
+8.Remove element/content
+    a.remove()
+    b.empty()
+
+9.handling classes and attributes
+    a.addClass()
+    b.removeClass()
+    c.toggleClass()
+    d.attr()
+
+10.Adding css by Jquery
+    a.css()
+
+11.Jquery DOM Traversal 
+    a.parent()
+    b.children()
+    c.next()
+    d.prev()
+    e.first()
+    f.last()
+
+11.Ajax Method
+    syntax:-
+        $.ajax({property:value})
+
+
+
+
+----Prerequisites of ReactJs----
+1.Functions
+2.Arrays and Loops(Map,ForEach)
+3.Objects
+4.Events
+5.Ternery Operator
+6.if and else
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main-box {
+            background-color: lightseagreen;
+            padding: 60px;
+            display: flex;
+            gap: 40px;
+        }
+
+        .box {
+            height: 200px;
+            width: 200px;
+            background-color: crimson;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-box">
+        <div class="box A">A</div>
+        <div class="box B">B</div>
+        <div class="box C">C</div>
+        <div class="box D">D</div>
+    </div>
+
+
+    <script>
+        // DOM Traversel Methods
+
+        // parentElement
+        // let childC = document.querySelector('.C')
+        // console.log(childC);
+        // let parent = childC.parentElement
+        // console.log(parent);
+
+        // children
+        // let parent = document.querySelector('.main-box')
+        // console.log(parent);
+        // let children = parent.children
+        // console.log(children[3]);
+
+        // firstElementChild
+        // let parent = document.querySelector('.main-box')
+        // let first = parent.firstElementChild
+        // console.log(first);
+
+        // lastElementChild
+        // let parent = document.querySelector('.main-box')
+        // let last = parent.lastElementChild
+        // console.log(last);
+
+        // nextElementSibling
+        // let childC = document.querySelector('.C')
+        // let next = childC.nextElementSibling
+        // console.log(next);
+
+        // previousElementSibling
+        // let childC = document.querySelector('.C')
+        // let previous = childC.previousElementSibling
+        // console.log(previous);
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            background-color: crimson;
+            display: flex;
+            justify-content: space-between;
+            padding-inline: 50px;
+            height: 60px;
+            align-items: center;
+        }
+
+        .menu {
+            display: flex;
+            gap: 60px;
+            list-style: none;
+        }
+
+        .menu li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .logo {
+            font-size: 35px;
+            color: white;
+        }
+
+        .logo span {
+            color: greenyellow;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 17px;
+            border: none;
+            outline: none;
+            background-color: transparent;
+            border: 2px solid white;
+            color: white;
+            border-radius: 6px;
+        }
+
+        .sidebar {
+            height: calc(100vh - 60px);
+            width: 280px;
+            background-color: lightseagreen;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 50px;
+            gap: 100px;
+        }
+
+        .logo1 {
+            font-size: 40px;
+            color: white;
+        }
+
+        .menu1 {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .menu1 li a {
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo"><span>C</span>ompany</div>
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        <button>Sign In</button>
+    </nav>
+
+    <div class="sidebar">
+        <div class="logo1">Company</div>
+        <ul class="menu1">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+</body>
+
+</html>

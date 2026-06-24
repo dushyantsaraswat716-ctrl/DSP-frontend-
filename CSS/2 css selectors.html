@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* universal */
+        /* *{
+            color: crimson;
+        } */
+
+        /* type */
+        /* h1{
+           color: aqua; 
+        }
+        p{
+            font-size: 40px;
+        } */
+
+        /* compound/group */
+
+        /* h1,button,h4{
+            background-color: greenyellow;
+            color: white;
+        } */
+
+        /* class and id */
+        /* .main{
+            color: crimson;
+        }
+
+        .green{
+            background-color: greenyellow;
+        } */
+
+
+        /* #para{
+            color: white;
+            background-color: orange;
+        }
+
+        #head{
+            font-size: 60px;
+            color: lightseagreen;
+        } */
+
+        /* attribute */
+
+        /* input[type='number']{
+            background-color: greenyellow;
+        } */
+
+        /* input[id]{
+            color: aqua;
+        } */
+
+
+        /* descendents */
+        /* h2{
+            color: crimson;
+        } */
+
+        /* .parent > h2{
+            color: crimson;
+        } */
+
+        /* h2 ~ p{
+            color: aqua;
+        }
+
+        .parent h2 ~ p{
+            color: aqua;
+        } */
+
+
+        /* .parent h1 ~ p{
+            color: greenyellow;
+        } */
+
+        /* .parent h1 + p{
+            color: crimson;
+        } */
+    </style>
+</head>
+
+<body>
+    <h1 class="main green">Hello World</h1>
+    <p id="para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia, laudantium.</p>
+    <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit.</h1>
+    <button>click</button>
+    <h2 class="main" id="head">Lorem ipsum dolor sit amet consectetur.</h2>
+    <h4 class="green">Lorem ipsum dolor sit amet.</h4>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia, laudantium.</p>
+
+    <input type="text" id="myinput">
+    <input type="number">
+
+
+
+    <div class="parent">
+        <h1>Hello World</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt, minima.</p>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+        <button>click</button>
+        <div class="child">
+            <h1>Lorem ipsum dolor sit amet.</h1>
+            <h2>Lorem ipsum dolor sit amet.</h2>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

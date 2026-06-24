@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            font-size: 40px;
+        }
+    </style>
+</head>
+
+<body onload="windowLoad()" onresize="resized()" onscroll="scrolling()" onrightclick="rightClicked()">
+    <h1 onmousedown="down(12,15)" onmouseup="up(10,22)">Hello World</h1>
+    <p onmouseenter="enter()" onmouseout="out()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae
+        blanditiis facilis placeat accusamus quas, nulla animi pariatur accusantium nostrum aperiam debitis dolor, saepe
+        voluptatem eum ducimus minima quae ea labore fuga eos earum quibusdam. Ex ipsum fugiat quasi dolor officiis
+        exercitationem iure incidunt, sequi libero explicabo deleniti quae accusamus quis!</p>
+
+
+
+    <input onkeypress="pressed()" type="text" onkeydown="keyDown()" onkeyup="keyUp()">
+    <button onclick="greet()" ondblclick="double()" oncontextmenu="rightClicked()">click</button>
+
+
+
+    <script>
+
+
+        // Events
+
+        // mouse events
+
+        // click 
+
+        function greet() {
+            console.log("Good Morning");
+        }
+
+        // double click
+
+        function double() {
+            console.log("You have double clicked on button");
+        }
+
+        // right click
+
+        function rightClicked() {
+            console.log("right clicked");
+
+        }
+
+        // mouse enter
+
+        let enter = function () {
+            console.log("You are entered over the element");
+
+        }
+
+        // mouse out
+
+        let out = function () {
+            console.log("You are out of the element");
+        }
+
+        // mouse down
+
+        let down = (n1, n2) => {
+            console.log("The result is " + (n1 + n2));
+
+        }
+
+        // mouse up
+
+        let up = (n1, n2) => {
+            console.log("The result is " + (n1 * n2));
+
+        }
+
+        // keyboard events
+
+        // key press
+
+        function pressed() {
+            console.log("You have pressed a key");
+
+        }
+
+        // key down
+
+        function keyDown() {
+            console.log("Your key is down");
+
+        }
+
+        // key up
+
+        function keyUp() {
+            console.log("Your key is up");
+
+        }
+
+        // window events
+
+        // load
+
+        function windowLoad() {
+            console.log("Window is loaded");
+
+        }
+
+        // resized
+
+        function resized() {
+            console.log("You have changed the size");
+
+        }
+
+        // scroll
+
+        function scrolling() {
+            console.log("You are scrolling");
+
+        }
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

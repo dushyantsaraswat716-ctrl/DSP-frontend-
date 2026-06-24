@@ -1,0 +1,161 @@
+---------------CSS----------------
+1.What is CSS?
+2.Why we use CSS?
+3.Syntax of CSS.
+
+    selector{
+        property:value;
+        property:value;
+    }
+
+
+4.How to add css to html and their methods :-
+    a.inline css
+    b.internal css
+    c.external css
+
+5.Comments in css.
+
+6.CSS Selectors :-
+    a.universal
+    b.type
+    c.compound/group
+    d.by class
+    e.by Id
+    f.by attributes
+    g.descendents
+        i.child :- direct child ('>'), all child (' ') 
+        ii.general siblings (~)
+        iii.adjacent siblings (+)
+
+-----Colors-----
+1.color
+2.background color
+3.types of colors :- basic, rgb, hash colors
+
+-----Font Properties-----
+1.color
+2.font-size
+3.font-family
+4.Text-Align
+
+----CSS Box Model---
+1.Height
+2.Width
+3.Margin  (left,right,top,bottom)
+4.Padding (left,right,top,bottom)
+5.borders:-
+    a.width
+    b.style
+    c.color
+    d.border-radius
+
+----Backgrounds----
+1.background-image
+2.background-color
+3.background
+4.backgrounds positions
+5.background size
+6.background-repeat
+7.linear-gradiend :-
+    b. by sides
+    c. by angle
+    d. tranparency
+    e. by color percentage
+8.radial-gradient
+    a. by color percentage
+
+
+----Display----
+1.inline elements :- button, img, span, a 
+2.block elements  :- heading, p ,div , form, ul, li,
+
+----Flex Box----
+1.Parent Properties
+  a.display
+  b.align-items (vertically) :- start, center, end
+  c.justify-content (horizontally) :- start, center, end, space-between, space-evenly, space-around
+  d.gap
+  e.flex-direction
+  f.flex-wrap
+
+2.Child Properties
+    a.align-self
+    b.justify-self
+    c.flex-grow
+    d.flex-shrink
+    e.flex-basis
+
+----Positions----
+1.Relative
+2.Absolute
+3.Fixed
+4.Sticky
+
+----Pseudo Classes----
+1.first-child
+2.last-child
+3.nth-child  [even(2n),odd(2n+1) and general numbers]
+4.hover
+5.active
+6.checked
+
+----Pseudo Elements----
+1.first-letter
+2.first-line
+3.placeholder
+4.before
+5.after
+
+
+----2D Transformation----
+1.translateX()
+2.translateY()
+3.rotate()
+4.scale()
+5.skew()
+6.matrix(scaleX(), skewY(), skewX(), scaleY(), translateX(), translateY())
+
+
+----Animations----
+1.What is animation?
+2.How to create animation by @keyframes
+3.Animation Properties :-
+    a.animation-name
+    b.animation-duration
+    c.animation-delay
+    d.animation-iteration-count
+    e.animation-timing-function
+    f.animation-fill-mode
+
+
+----Media Query----
+    syntax:-
+        @media screen and (width<(xyz)px){
+            selector{
+                property:value;
+            }
+        }
+
+   
+
+
+  
+
+----Bootstrap----
+
+    1.colors
+    2.bg-color
+    3.border
+    4.box-model (margin and padding)
+    5.width and height
+    6.display (flex,none)
+    7.positions
+    8.grid(for responsiveness)
+    9.components
+
+
+
+
+
+  

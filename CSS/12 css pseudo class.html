@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .box p:first-child {
+            color: crimson;
+        }
+
+        p:last-child {
+            color: aqua;
+            transition: 2s;
+        }
+
+        p:nth-child(2n+1) {
+            color: orange;
+        }
+
+        /* .box{
+            background-color: lightseagreen;
+        } */
+
+        /* .box:hover{
+            background-color: greenyellow;
+        } */
+
+        p:last-child:hover {
+            color: aquamarine;
+            font-size: 20px;
+        }
+
+        a:hover {
+            color: crimson;
+        }
+
+        a:active {
+            color: aqua;
+            font-size: 25px;
+        }
+
+        .sidebar {
+            height: 100vh;
+            width: 270px;
+            position: fixed;
+            top: 0;
+            right: -270px;
+            background-color: crimson;
+            transition: 1s;
+        }
+
+        #nav-check:checked+.sidebar {
+            right: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia, ex.</p>
+
+    <div class="box">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+        <h4>Lorem ipsum dolor sit amet.</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+    </div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quia, voluptatibus!</p>
+
+    <a href="#">YouTube</a>
+    <input type="checkbox" id="nav-check">
+
+    <div class="sidebar"></div>
+
+
+</body>
+
+</html>

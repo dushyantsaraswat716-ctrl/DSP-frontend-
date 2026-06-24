@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Hello World</h1>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <button>click</button>
+    <button id="remove">remove</button>
+
+    <form style="margin-block: 60px;border: 2px solid crimson; padding: 20px;">
+        name : <input type="text" name="name" id="name"> <br><br>
+        email : <input type="email" name="email" id="email"> <br><br>
+        mobile : <input type="number" name="mobile" id="mobile"> <br><br>
+        city : <select name="city" id="">
+            <option value="Mathura">Mathura</option>
+            <option value="Vrindavan">Vrindavan</option>
+            <option value="Pune">Pune</option>
+            <option value="Agra">Agra</option>
+        </select> <br> <br>
+        <input type="submit">
+    </form>
+
+
+
+    <script>
+        // Events handling with DOM
+
+        // addEventListener
+        // let btn = document.querySelector('button')
+
+        // named function
+        // function greet() {
+        //     console.log("Good Morning");
+        // }
+        // btn.addEventListener('click', greet)
+
+        // anonymouse function
+        // btn.addEventListener('click', ()=> {
+        //     console.log("Good Morning");
+        // })
+
+        // removeEventListener
+        // let btn = document.querySelector('button')
+        // function greet() {
+        //     console.log("Good Morning");
+        // }
+        // function sum() {
+        //     console.log(10);
+        // }
+
+
+        // btn.addEventListener('click', greet)
+        // btn.addEventListener('click', sum)
+
+
+        // let removeBtn = document.querySelector('#remove')
+
+        // removeBtn.addEventListener('click', function () {
+        //     btn.removeEventListener('click', greet)
+        // })
+
+
+        // this context
+        // let btn = document.querySelector('button')
+
+        // btn.addEventListener('click',function(){
+        //     this.style.backgroundColor = 'aqua'
+        // })
+
+        // event parameter
+        // let btn = document.querySelector('button')
+
+        // btn.addEventListener('click', function (e) {
+        //     console.log(e.target);
+        //     console.log(this);
+        // })
+
+        // Form Events
+
+        // focus
+        let input = document.querySelector('#name')
+
+        input.addEventListener('focus', function () {
+            this.style.backgroundColor = 'crimson'
+        })
+
+        // blur
+        input.addEventListener('blur', function () {
+            this.style.backgroundColor = 'aqua'
+        })
+
+        // input
+        // input.addEventListener('input', function () {
+        //     let value = this.value
+
+        //     if (value.length > 10) {
+        //         this.value = ''
+        //     }
+        //     else {
+        //         console.log(value);
+        //     }
+        // })
+
+        // change
+        input.addEventListener('change', function () {
+            console.log(this.value);
+        })
+        let select = document.querySelector('select')
+        select.addEventListener('change', function () {
+            console.log(this.value);
+        })
+
+        // select
+        let para = document.querySelector('p')
+        para.addEventListener('select', function () {
+            console.log("Selected....");
+        })
+
+        // submit
+        let form = document.querySelector('form')
+        form.addEventListener('submit', function (e) {
+            e.preventDefault()
+            console.log("Form is Submitted....");
+
+            let form = this
+
+            let data = {
+                name: form.name.value,
+                email: form.email.value,
+                mobile: form.mobile.value,
+                city: form.city.value
+            }
+            console.log(data);
+
+            form.reset()
+
+        })
+
+
+    </script>
+</body>
+
+</html>
